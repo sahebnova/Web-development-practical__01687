@@ -1,0 +1,20 @@
+{
+    "student": {
+        "name": "Saheb Khan",
+        "course": "Web Development",
+        "university": "Rungta International Skills University",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Bootstrap",
+            "JSON"
+        ],
+        "projects": [
+            "Personal Profile Website",
+            "College Fest Website",
+            "Student Marks Calculator"
+        ],
+        "email": "sahebkhan@example.com"
+    }
+}
